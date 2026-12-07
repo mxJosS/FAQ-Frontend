@@ -86,7 +86,7 @@ html{
 .flecha {
     transition: transform 0.3s;
 }
-
+/* Es para rotar la flecha */
 .rotarflecha {
     transform: rotate(180deg);
 }
