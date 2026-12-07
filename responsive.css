@@ -1,0 +1,15 @@
+/* No lo pidio pero, pero lo hice para que se vea mejor */
+@media (max-width: 430px) {
+    .faq_titulo {
+        font-size: 28px;
+    }
+
+    .acordeon_titulo {
+        font-size: 14px;
+        padding: 15px;
+    }
+
+    .acordeon_contenido {
+        padding: 0 15px 15px;
+    }
+}
